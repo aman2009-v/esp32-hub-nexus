@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Shared contracts and versioned wire protocol for ESP32 Hub Nexus.</Description>
+  </PropertyGroup>
+</Project>
+

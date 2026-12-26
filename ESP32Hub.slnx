@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ESP32Hub.Protocol/ESP32Hub.Protocol.csproj" />
+    <Project Path="src/ESP32Hub.Service/ESP32Hub.Service.csproj" />
+    <Project Path="src/ESP32Hub.Manager/ESP32Hub.Manager.csproj" />
+    <Project Path="src/ESP32Hub.Agent/ESP32Hub.Agent.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ESP32Hub.IntegrationClient/ESP32Hub.IntegrationClient.csproj" />
+    <Project Path="tests/ESP32Hub.Protocol.Tests/ESP32Hub.Protocol.Tests.csproj" />
+    <Project Path="tests/ESP32Hub.Simulator/ESP32Hub.Simulator.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <Deterministic>true</Deterministic>
+    <LangVersion>latest</LangVersion>
+    <Company>ESP32 Hub</Company>
+    <Product>ESP32 Hub Nexus</Product>
+    <Version>1.0.6</Version>
+  </PropertyGroup>
+</Project>

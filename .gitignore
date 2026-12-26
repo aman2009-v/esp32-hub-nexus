@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+.vscode/
+publish/
+artifacts/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.user
+*.suo
+*.log
+*.tmp
+

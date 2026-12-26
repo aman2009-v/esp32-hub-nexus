@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>ESP32HubAgent</AssemblyName>
+    <RootNamespace>ESP32Hub.Agent</RootNamespace>
+    <Description>Per-user background automation runner for ESP32 Hub Nexus.</Description>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ESP32Hub.Protocol\ESP32Hub.Protocol.csproj" />
+  </ItemGroup>
+</Project>

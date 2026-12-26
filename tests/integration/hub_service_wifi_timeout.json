@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "transportPriority": [
+    "Wifi"
+  ],
+  "usb": {
+    "enabled": false,
+    "port": "AUTO",
+    "baudRate": 115200
+  },
+  "wifi": {
+    "enabled": true,
+    "host": "esp32-hub-timeout-test.invalid",
+    "port": 5052,
+    "connectTimeoutMs": 500
+  },
+  "bluetooth": {
+    "enabled": false,
+    "port": "",
+    "baudRate": 115200
+  },
+  "legacyPort": 15051,
+  "controlPipeName": "ESP32Hub.Control.TimeoutTest",
+  "reconnectDelayMs": 250,
+  "handshakeTimeoutMs": 500,
+  "logRetentionDays": 3,
+  "logFileSizeMb": 1,
+  "cachedDevices": []
+}

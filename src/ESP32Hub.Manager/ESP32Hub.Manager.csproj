@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>ESP32HubManager</AssemblyName>
+    <RootNamespace>ESP32Hub.Manager</RootNamespace>
+    <Description>Modern premium Windows control center for ESP32 Hub Nexus.</Description>
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>true</SelfContained>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <ApplicationIcon>Assets\ESP32Hub.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ESP32Hub.Protocol\ESP32Hub.Protocol.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ESP32Hub.png" />
+  </ItemGroup>
+</Project>

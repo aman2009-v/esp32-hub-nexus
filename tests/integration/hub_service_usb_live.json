@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "transportPriority": [
+    "Usb"
+  ],
+  "usb": {
+    "enabled": true,
+    "port": "AUTO",
+    "baudRate": 115200
+  },
+  "wifi": {
+    "enabled": false,
+    "host": "",
+    "port": 5052,
+    "connectTimeoutMs": 2500
+  },
+  "bluetooth": {
+    "enabled": false,
+    "port": "",
+    "baudRate": 115200
+  },
+  "legacyPort": 15052,
+  "controlPipeName": "ESP32Hub.Control.UsbLiveTest",
+  "reconnectDelayMs": 500,
+  "handshakeTimeoutMs": 4000,
+  "logRetentionDays": 3,
+  "logFileSizeMb": 1,
+  "cachedDevices": []
+}

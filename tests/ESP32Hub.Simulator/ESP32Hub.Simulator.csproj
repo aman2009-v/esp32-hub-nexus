@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>ESP32HubSimulator</AssemblyName>
+    <RootNamespace>ESP32Hub.Simulator</RootNamespace>
+    <Description>TCP firmware simulator for end-to-end Hub development and tests.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\ESP32Hub.Protocol\ESP32Hub.Protocol.csproj" />
+  </ItemGroup>
+</Project>
+
